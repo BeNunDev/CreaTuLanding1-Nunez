@@ -35,7 +35,7 @@ En esta etapa se desarrollan los **componentes base** que estructuran la aplicac
 1. Cloná este repositorio:
 
    ```bash
-   git clone https://github.com/tuusuario/tumuebleonline.git
+  https://github.com/BeNunDev/CreaTuLanding1-Nunez.git
 
 2. Entrá a la carpeta del proyecto:
 
@@ -58,7 +58,7 @@ npm run dev
 🌐 Deploy del proyecto
 
 El sitio se encuentra publicado en Vercel:
-🔗 https://tumuebleonline.vercel.app/
+🔗 https://preentrega1-crea-tu-landing1-nunez.vercel.app/
 
 👨‍💻 Autor
 
