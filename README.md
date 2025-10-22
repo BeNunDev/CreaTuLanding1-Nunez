@@ -35,7 +35,7 @@ En esta etapa se desarrollan los **componentes base** que estructuran la aplicac
 1. Cloná este repositorio:
 
    ```bash
-  https://github.com/BeNunDev/CreaTuLanding1-Nunez.git
+   git clone https://github.com/BeNunDev/CreaTuLanding1-Nunez.git
 
 2. Entrá a la carpeta del proyecto:
 
